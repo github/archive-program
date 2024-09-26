@@ -361,7 +361,7 @@ This section will also include several other data sources recommended by GitHub&
 
 As the Tech Tree is a companion piece to the GitHub Arctic Code Vault, it will contain an index with the name, brief description, and film reel number for all of the GitHub repositories stored in the Arctic Code Vault, i.e. every active public GitHub repo as of 02/02/2020.
 
-This index will also highlight the 15,000 GitHub repositories which are the most-starred or most-depended-on at the time the archive was written. (These are also the repositories which will be stored in the two-reel &quot;greatest hits&quot; subsets of the archive, to be kept with partners such as Oxford&#39;s Bodleian Library and others.)
+This index will also highlight the 15,000 GitHub repositories which are the most-starred or most-depended-on at the time the archive was written. (These are also the repositories which will be stored in the two-reel &quot;greatest hits&quot; subsets of the archive, to be kept with partners such as Oxford&#39;s Bodleian Library and others).
 
 It is worth noting that every individual reel of the Arctic Code Vault also has its own index itemizing its contents, along with all of the instructions and information required to decode the information stored in that reel. This master index will be a superset of all of those indexes, to serve as a backup and a convenience for the archive&#39;s inheritors.
 
